@@ -1,0 +1,9 @@
+anthropic>=2.20
+pydantic>=2
+torch
+transformers>=4.56
+datasets
+accelerate
+peft>=0.17
+trl>=0.24
+bitsandbytes
